@@ -1,0 +1,19 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.bubbleladder.mhsunweightedv1'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.bubbleladder.autorange80short16shadow'
+        minSdk 26
+        targetSdk 35
+        versionCode 1916
+        versionName '1.9.S16-SHADOW'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
